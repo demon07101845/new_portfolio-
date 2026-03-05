@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ambak Logo - Purple Triangle -->
+  <g>
+    <!-- Top Circle -->
+    <circle cx="60" cy="20" r="7" fill="#5B4B9D"/>
+    
+    <!-- Main Triangle -->
+    <polygon points="60,35 100,110 20,110" fill="#5B4B9D"/>
+    
+    <!-- Bottom Left Circle -->
+    <circle cx="40" cy="120" r="5" fill="#5B4B9D"/>
+    
+    <!-- Bottom Right Circle -->
+    <circle cx="80" cy="120" r="5" fill="#5B4B9D"/>
+  </g>
+</svg>
