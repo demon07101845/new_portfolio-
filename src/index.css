@@ -2,15 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Hide default cursor globally */
-body {
-  cursor: none !important;
-}
-
-* {
-  cursor: none !important;
-}
-
 @layer utilities {
   @keyframes float {
     0%,

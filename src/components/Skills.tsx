@@ -46,11 +46,17 @@ export default function Skills() {
   return (
     <section id="skills" className="py-20 bg-slate-900 overflow-hidden">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            Skills & Technologies
-          </h2>
-          <div className="w-20 h-1 bg-blue-600 mx-auto"></div>
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              Skills & Technologies
+            </h2>
+            <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-cyan-600 mx-auto mb-6"></div>
+            <p className="text-slate-400 text-lg max-w-2xl mx-auto">
+              Technologies and tools I work with to create exceptional digital
+              experiences.
+            </p>
+          </div>
         </div>
 
         <div className="relative">

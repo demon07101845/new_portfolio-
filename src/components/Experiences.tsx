@@ -77,14 +77,18 @@ export default function Experiences() {
             <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
               My Experience
             </h2>
-            <div className="w-20 h-1 bg-blue-600 mx-auto"></div>
+            <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-cyan-600 mx-auto mb-6"></div>
+            <p className="text-slate-600 text-lg max-w-2xl mx-auto">
+              Professional experience and internships that shaped my career
+              journey.
+            </p>
           </div>
 
           <div className="relative">
             {/* Center Timeline Line */}
             <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-blue-400 via-blue-600 to-cyan-600"></div>
 
-            <div className="space-y-12">
+            <div className="space-y-12 max-w-4xl mx-auto">
               {experiences.map((exp, index) => (
                 <div
                   key={index}
